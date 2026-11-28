@@ -1,8 +1,9 @@
 import type { MetadataRoute } from 'next';
 import { getAllPosts } from '@/lib/blog/posts';
+import { getSiteUrl } from '../lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://rankautonomous.com';
+  const baseUrl = getSiteUrl();
   const staticRoutes = [
     '',
     '/features',
